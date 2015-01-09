@@ -1,4 +1,4 @@
-If you are creating a "new" database (no old data) the database schema is set to **108**.   If you are attempting to modify an existing database,  you'll likely want to change the database schema version to "107" in Barnyard2-extra source code.   That line can be found at:
+If you are creating a "new" database (no old data) the database schema is set to **108**.   If you are attempting to modify an existing database,  you'll likely want to change the database schema version to **107** in Barnyard2-extra source code.   That line can be found at:
 
  https://github.com/beave/barnyard2-extra/blob/master/src/output-plugins/spo_database.h#L521
 
